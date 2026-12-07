@@ -39,7 +39,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: beszel
-          image: henrygd/beszel:0.21.1
+          image: henrygd/beszel:0.21.2
           securityContext:
             runAsNonRoot: true
             allowPrivilegeEscalation: false
