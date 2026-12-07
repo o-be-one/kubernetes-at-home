@@ -52,7 +52,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: metube
-          image: ghcr.io/alexta69/metube:2026.11.14
+          image: ghcr.io/alexta69/metube:2026.12.07
           securityContext:
             readOnlyRootFilesystem: true
             allowPrivilegeEscalation: false
